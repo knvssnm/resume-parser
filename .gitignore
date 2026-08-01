@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/
+parsed_resumes/*.json
+!parsed_resumes/.gitkeep

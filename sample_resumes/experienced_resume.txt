@@ -1,0 +1,33 @@
+ARJUN MEHTA
+
+Bengaluru, India
+
+PROFESSIONAL SUMMARY
+
+Cloud and DevOps Engineer with experience designing CI/CD pipelines,
+container platforms and cloud infrastructure.
+
+TECHNICAL SKILLS
+
+Microsoft Azure, Azure DevOps, Python, Terraform, Docker, Kubernetes,
+Git, GitHub Actions, Linux, Bash, Jenkins and Prometheus.
+
+PROFESSIONAL EXPERIENCE
+
+Senior DevOps Engineer
+CloudNova Technologies
+January 2023 - Present
+
+Designed Azure infrastructure using Terraform.
+Built CI/CD pipelines using Azure DevOps and GitHub Actions.
+Deployed containerized applications to Azure Kubernetes Service.
+Implemented monitoring using Prometheus and Grafana.
+
+DevOps Engineer
+Digital Systems Private Limited
+July 2020 - December 2022
+
+Maintained Jenkins build and deployment pipelines.
+Created Docker images for Python and Java applications.
+Administered Linux servers and automated tasks using Bash and Python.
+Supported Kubernetes application deployments.
